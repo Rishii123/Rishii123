@@ -43,9 +43,3 @@ Alongside that, I regularly practice DSA to keep improving my problem-solving sk
 
 ---
 
-# 📊 GitHub Stats:
-<br>
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rishii123&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
