@@ -1,10 +1,12 @@
 
 # 💫 About Me:
-Hi, I’m Krishika, B.Tech in Computer Science 2026 Graduate, with a strong curiosity for how systems work and a constant drive to learn and improve.<br>I’ve always been curious about how systems function behind the scenes, which is why I spent time strengthening my fundamentals in Data Structures, DBMS, and Operating Systems, while also applying them through hands-on projects.<br>Recently, I’ve been working on an Employee Tracking System at CDAC, where I got to deal with real challenges like handling user data, GPS tracking, and building features that are actually usable. That experience taught me that development isn’t just about writing code—it’s about solving problems in a clean and practical way.<br>I’m particularly interested in full-stack development (especially MERN) and enjoy working on projects that involve logic, data, and user interaction. Alongside that, I regularly practice DSA to keep improving my problem-solving skills.<br>At this stage, I’m looking for opportunities where I can learn fast, take ownership of real work, and grow into a strong software engineer while contributing meaningfully to the team.<br>
+Hi, I’m Krishika, B.Tech in Computer Science 2026 Graduate, with a strong curiosity for how systems work and a constant drive to learn and improve.<br>I’ve always been curious about how systems function behind the scenes, which is why I spent time strengthening my fundamentals in Data Structures, DBMS, and Operating Systems, while also applying them through hands-on projects.<br>Recently, I’ve been working on an Employee Tracking System at CDAC, where I got to deal with real challenges like handling user data, GPS tracking, and building features that are actually usable. That experience taught me that development isn’t just about writing code—it’s about solving problems in a clean and practical way.<br>I’m particularly interested in full-stack development (especially MERN) and enjoy working on projects that involve logic, data, and user interaction.
+Alongside that, I regularly practice DSA to keep improving my problem-solving skills.<br>At this stage, I’m looking for opportunities where I can learn fast, take ownership of real work, and grow into a strong software engineer while contributing meaningfully to the team.<br>
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/krishika-bhandari-a91a73270) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bkrishika1234@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/krishika-bhandari-a91a73270)
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bkrishika1234@gmail.com) 
 [![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=leetcode&logoColor=black)](https://leetcode.com/Krishii) 
 
 
